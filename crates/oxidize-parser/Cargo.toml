@@ -1,0 +1,15 @@
+[package]
+name = "oxidize-parser"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+oxidize-ir.workspace = true
+thiserror.workspace = true
+tree-sitter.workspace = true
+tree-sitter-python.workspace = true
+tree-sitter-javascript.workspace = true
+tree-sitter-typescript.workspace = true
+tree-sitter-c.workspace = true
+tree-sitter-go.workspace = true
+tree-sitter-java.workspace = true
