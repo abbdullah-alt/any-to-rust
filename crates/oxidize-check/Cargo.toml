@@ -1,0 +1,9 @@
+[package]
+name = "oxidize-check"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
