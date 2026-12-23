@@ -1,0 +1,7 @@
+[package]
+name = "oxidize-codegen"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+oxidize-ir.workspace = true
